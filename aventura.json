@@ -1,0 +1,16 @@
+{
+    "jugador": {
+        "base": 0,
+        "nivel": 4,
+        "x": 2,
+        "y": 1
+    },
+    "enemigos": [
+        {
+            "base": 3,
+            "nivel": 4,
+            "x": 7,
+            "y": 2
+        }
+    ]
+}
